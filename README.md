@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**withered2995/withered2995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  # Hi there, I’m Valeria 👋
 
-Here are some ideas to get you started:
+  **Frontend Developer based in Lisbon 🇵🇹**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  *Building the future of learning at a stealth EdTech startup.*
+
+</div>
+
+<br />
+
+### 👩‍💻 What I do
+I specialize in **Front End Development** with a growing interest in Backend architecture.
+
+### 🌎 Background
+* **Origin:** Originally from Canada 🇨🇦
+* **Education:** University graduate (Canada)
+* **Current:** Living and working in Lisbon, Portugal 🇵🇹
+
+### ⚡ Interests & Philosophy
+| I like working on... | Outside of work |
+| :--- | :--- |
+| 🧠 Thoughtful products | 🍳 Cooking & experimenting with recipes |
+| 🎨 Well-built interfaces | ✈️ Traveling |
+| 🛠️ Things that are actually useful | 🍜 Finding good food in new places |
